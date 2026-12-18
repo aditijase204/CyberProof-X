@@ -1,0 +1,6 @@
+SYNTHETIC PAYMENT RECEIPT — not a bank record
+Date: 2026-12-10 10:25
+Transaction ID: DEMO-UTR-10001
+Amount: INR 25,000.00
+Status: successful
+Beneficiary: demo-invest@sample.invalid

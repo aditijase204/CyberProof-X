@@ -1,0 +1,2 @@
+issuer,event_id,timestamp,device_id,account_id,ip_address,role,outcome
+other-demo-platform,s-007,2026-12-16T03:40:00Z,token-alpha,acct-06,203.0.113.1,initiator,legitimate

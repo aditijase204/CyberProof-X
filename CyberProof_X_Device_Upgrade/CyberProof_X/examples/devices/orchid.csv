@@ -1,0 +1,3 @@
+issuer,event_id,timestamp,device_id,account_id,ip_address,role,outcome
+demo-platform,s-001,2026-12-10T04:55:00Z,token-alpha,acct-01,192.0.2.10,initiator,fraud_labeled
+demo-platform,s-002,2026-12-10T04:56:00Z,token-victim-a,acct-01,192.0.2.10,victim,disputed

@@ -1,0 +1,5 @@
+SYNTHETIC TRAINING EXAMPLE — no real people
+2026-12-10 10:02 Agent: Welcome to the investment trading programme.
+2026-12-10 10:18 Agent: Deposit INR 25,000 to start trading. Pay demo-invest@sample.invalid.
+2026-12-10 10:40 Agent: A further INR 25,000 is requested to activate withdrawals.
+2026-12-10 10:46 Complainant: I need to verify this before proceeding.

@@ -1,0 +1,5 @@
+SYNTHETIC RECEIPT - intentionally contradictory
+Date: 2026-12-10 10:25
+Transaction ID: DEMO-UTR-10001
+Amount: INR 30,000.00
+Status: successful

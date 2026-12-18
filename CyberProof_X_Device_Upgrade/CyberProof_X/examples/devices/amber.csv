@@ -1,0 +1,2 @@
+issuer,event_id,timestamp,device_id,account_id,ip_address,role,outcome
+demo-platform,s-005,2026-12-13T04:55:00Z,token-beta,acct-04,198.51.100.9,initiator,disputed

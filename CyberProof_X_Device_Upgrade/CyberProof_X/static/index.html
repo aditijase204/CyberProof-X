@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="Local evidence-grounded cyber fraud investigation workbench"><title>CyberProof X — Investigation Studio</title><link rel="icon" href="/static/favicon.png"><link rel="stylesheet" href="/static/app.css"><script src="/static/network-ui.js" defer></script><script src="/static/device-ui.js" defer></script><script src="/static/app.js" defer></script></head>
+<body><div class="layout">
+<aside class="sidebar">
+  <a class="brand" href="/"><span class="brandmark">X</span><span>CYBER<span class="accent">PROOF X</span><small>FORENSIC INTELLIGENCE</small></span></a>
+  <div class="side-section"><span class="side-label">WORKSPACE</span><nav aria-label="Workspace navigation">
+    <button class="nav active" data-view="overview"><span>◈</span>Command center</button>
+    <button class="nav" data-view="network"><span>◎</span>Network constellation</button>
+    <button class="nav" data-view="devices"><span>▦</span>Device intelligence</button>
+    <button class="nav" data-view="resilience"><span>▱</span>Resilience arena</button>
+    <button class="nav" data-view="evidence"><span>▧</span>Evidence vault</button>
+    <button class="nav" data-view="timeline"><span>◷</span>Event reconstruction</button>
+    <button class="nav" data-view="verify"><span>⛉</span>Verification lab</button>
+    <button class="nav" data-view="assistant"><span>✳</span>Case assistant</button>
+    <button class="nav" data-view="reports"><span>▤</span>Case reports</button>
+    <button class="nav" data-view="benchmark"><span>▥</span>Model evaluation</button>
+  </nav></div>
+  <div class="side-section case-section"><span class="side-label">ACTIVE CASE</span><select id="caseSelect" aria-label="Active case"></select><button id="newCase" class="button subtle wide">＋ New investigation</button><button id="demoCase" class="button subtle wide">Open sample case</button></div>
+  <div class="side-bottom"><div class="local"><i></i><span><b>Encrypted local vault</b><small>No cloud processing</small></span></div><button id="motion" class="button subtle wide">Pause background motion</button><p>Research prototype · Not a verdict</p></div>
+</aside>
+<main class="main">
+  <header class="topbar"><div class="crumb"><span>Investigation studio</span><span class="slash">/</span><strong id="currentView">Command center</strong></div><div class="top-right"><span class="status"><i></i> LOCAL SESSION</span><span id="clock"></span><span class="avatar">X</span></div></header>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <div id="content" class="content"><div class="loading">Initializing local case vault…</div></div>
+  <footer>CyberProof X · Evidence is not proof of guilt. For actual financial fraud in India, report promptly through 1930 or <a href="https://cybercrime.gov.in/" target="_blank" rel="noreferrer">the official portal</a>.</footer>
+</main>
+</div>
+<dialog id="modal"><form id="modalForm"><div id="modalBody"></div><div class="modal-actions"><button value="cancel" type="button" class="button subtle" id="closeModal">Cancel</button><button class="button primary" type="submit" id="modalSubmit">Save</button></div></form></dialog>
+</body></html>

@@ -1,0 +1,7 @@
+SYNTHETIC EMAIL
+2026-12-10 11:12 
+From: demo-invest@sample.invalid
+Subject: Withdrawal fee requested
+Please review the additional INR 25,000 request. This message is not a payment receipt.
+Reference: DEMO-UTR-10001
+Website: https://demo-invest.example.invalid

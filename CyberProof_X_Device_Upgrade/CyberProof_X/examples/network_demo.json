@@ -1,0 +1,143 @@
+[
+  {
+    "title": "Orchid • Investment complaint",
+    "group": "orchid",
+    "claim": "50000",
+    "sources": [
+      {
+        "name": "01_chat.txt",
+        "kind": "chat",
+        "text": "SYNTHETIC TRAINING EXAMPLE — no real people\n2026-12-10 10:02 Agent: Welcome to the investment trading programme.\n2026-12-10 10:18 Agent: Deposit INR 25,000 to start trading. Pay demo-invest@sample.invalid.\n2026-12-10 10:40 Agent: A further INR 25,000 is requested to activate withdrawals.\n2026-12-10 10:46 Complainant: I need to verify this before proceeding.\n"
+      },
+      {
+        "name": "02_receipt.txt",
+        "kind": "receipt",
+        "text": "SYNTHETIC PAYMENT RECEIPT — not a bank record\nDate: 2026-12-10 10:25\nTransaction ID: DEMO-UTR-10001\nAmount: INR 25,000.00\nStatus: successful\nBeneficiary: demo-invest@sample.invalid\n"
+      },
+      {
+        "name": "03_email.txt",
+        "kind": "email",
+        "text": "SYNTHETIC EMAIL\n2026-12-10 11:12 \nFrom: demo-invest@sample.invalid\nSubject: Withdrawal fee requested\nPlease review the additional INR 25,000 request. This message is not a payment receipt.\nReference: DEMO-UTR-10001\nWebsite: https://demo-invest.example.invalid\n"
+      },
+      {
+        "name": "04_notes.txt",
+        "kind": "note",
+        "text": "SYNTHETIC COMPLAINANT NOTES\n2026-12-10 12:30 I reported a total loss of INR 50,000 but only have one payment receipt.\nI cannot confirm whether the second requested payment was actually sent.\nI would like to preserve evidence and review the missing documents.\n"
+      }
+    ]
+  },
+  {
+    "title": "Iris • Job deposit complaint",
+    "group": "orchid",
+    "claim": "40000",
+    "sources": [
+      {
+        "name": "chat.txt",
+        "kind": "chat",
+        "text": "SYNTHETIC CASE\n2026-12-11 11:20 Promised employment; requested a processing fee and deposit.\nWebsite: https://demo-invest.example.invalid\nSuspect contact: orchid-contact@sample.invalid"
+      },
+      {
+        "name": "receipt.txt",
+        "kind": "receipt",
+        "text": "SYNTHETIC PAYMENT RECEIPT\nDate: 2026-12-11 11:40\nTransaction ID: DEMO-UTR-20001\nAmount: INR 40000\nStatus: successful\nBeneficiary: demo-invest@sample.invalid"
+      }
+    ]
+  },
+  {
+    "title": "Violet • Withdrawal complaint",
+    "group": "orchid",
+    "claim": "60000",
+    "sources": [
+      {
+        "name": "chat.txt",
+        "kind": "chat",
+        "text": "SYNTHETIC CASE\n2026-12-12 09:15 निकासी शुल्क मांगा गया। जमा करने को कहा।\nಹಣ ಬಿಡುಗಡೆ ಮಾಡಲು ಪ್ರಕ್ರಿಯಾ ಶುಲ್ಕ ಕೇಳಿದರು.\nSuspect contact: orchid-contact@sample.invalid\nWebsite: https://demo-invest.example.invalid"
+      },
+      {
+        "name": "receipt.txt",
+        "kind": "receipt",
+        "text": "SYNTHETIC PAYMENT RECEIPT\nDate: 2026-12-12 09:50\nTransaction ID: DEMO-UTR-30001\nAmount: INR 60000\nStatus: successful\nBeneficiary: demo-invest@sample.invalid"
+      }
+    ]
+  },
+  {
+    "title": "Amber • Authority complaint",
+    "group": "amber",
+    "claim": "18000",
+    "sources": [
+      {
+        "name": "chat.txt",
+        "kind": "chat",
+        "text": "SYNTHETIC CASE\n2026-12-13 10:00 Person claimed to be a bank employee and demanded an urgent transfer.\nSuspect contact: amber-contact@sample.invalid\nWebsite: https://amber-verify.example.invalid"
+      },
+      {
+        "name": "receipt.txt",
+        "kind": "receipt",
+        "text": "SYNTHETIC PAYMENT RECEIPT\nDate: 2026-12-13 10:25\nTransaction ID: DEMO-UTR-40001\nAmount: INR 18000\nStatus: successful\nBeneficiary: amber-recipient@sample.invalid"
+      }
+    ]
+  },
+  {
+    "title": "Citrine • Identity complaint",
+    "group": "amber",
+    "claim": "22000",
+    "sources": [
+      {
+        "name": "chat.txt",
+        "kind": "chat",
+        "text": "SYNTHETIC CASE\n2026-12-14 12:11 A person pretended to be an official officer and asked to verify account immediately.\nSuspect contact: amber-contact@sample.invalid\nWebsite: https://amber-verify.example.invalid"
+      },
+      {
+        "name": "receipt.txt",
+        "kind": "receipt",
+        "text": "SYNTHETIC PAYMENT RECEIPT\nDate: 2026-12-14 12:42\nTransaction ID: DEMO-UTR-50001\nAmount: INR 22000\nStatus: successful\nBeneficiary: amber-recipient@sample.invalid"
+      }
+    ]
+  },
+  {
+    "title": "Aster • Separate fee dispute",
+    "group": null,
+    "claim": "5000",
+    "sources": [
+      {
+        "name": "note.txt",
+        "kind": "note",
+        "text": "SYNTHETIC CASE\n2026-12-14 13:00 Registration fee disputed. The same website was mentioned but recipient is different.\nWebsite: https://demo-invest.example.invalid"
+      },
+      {
+        "name": "receipt.txt",
+        "kind": "receipt",
+        "text": "SYNTHETIC PAYMENT RECEIPT\nDate: 2026-12-14 13:05\nTransaction ID: DEMO-UTR-60001\nAmount: INR 5000\nStatus: successful\nBeneficiary: independent-payee@sample.invalid"
+      }
+    ]
+  },
+  {
+    "title": "Lotus • Delivery dispute",
+    "group": null,
+    "claim": "1500",
+    "sources": [
+      {
+        "name": "note.txt",
+        "kind": "note",
+        "text": "SYNTHETIC CASE\n2026-12-15 15:00 Item was not delivered. The service requested delivery charge.\nWebsite: https://parcel-demo.example.invalid"
+      },
+      {
+        "name": "receipt.txt",
+        "kind": "receipt",
+        "text": "SYNTHETIC PAYMENT RECEIPT\nDate: 2026-12-15 15:30\nTransaction ID: DEMO-UTR-70001\nAmount: INR 1500\nStatus: successful\nBeneficiary: parcel-recipient@sample.invalid"
+      }
+    ]
+  },
+  {
+    "title": "Fern • Separate job enquiry",
+    "group": null,
+    "claim": "0",
+    "sources": [
+      {
+        "name": "note.txt",
+        "kind": "note",
+        "text": "SYNTHETIC CASE\n2026-12-16 09:10 Job offer and registration fee mentioned. No transfer completed.\nWebsite: https://different-jobs.example.invalid"
+      }
+    ]
+  }
+]

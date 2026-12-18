@@ -1,0 +1,5 @@
+# Local authenticated encryption and document processing
+cryptography>=43,<49
+pypdf>=5,<7
+Pillow>=11,<13
+reportlab>=4,<5
